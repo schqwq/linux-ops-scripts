@@ -4,4 +4,4 @@
 - `scripts/server_check.sh`：主机 CPU/内存/磁盘/Inode/服务巡检与阈值告警
 - `scripts/log_audit.sh`：SSH 与 Nginx 安全日志多模式审计
 - `scripts/auto_backup.sh`：配置与站点定时打包、SHA256 完整性校验及过期清理
-版本：v1.0（来自 main 主分支）
+版本：v1.0.0（已合并解决冲突）
