@@ -1,0 +1,7 @@
+*.log
+*.bak
+*.tar.gz
+*.sha256
+.env
+*.pem
+*.key
